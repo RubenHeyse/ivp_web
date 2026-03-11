@@ -1,0 +1,38 @@
+{
+  "name": "lqr-control-lab",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:wasm": "bash build_wasm.sh",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"
+  },
+  "dependencies": {
+    "@threlte/core": "^7.3.0",
+    "@threlte/extras": "^8.10.0",
+    "better-sqlite3": "^9.4.3",
+    "chart.js": "^4.4.2",
+    "jolt-physics": "^1.0.0",
+    "katex": "^0.16.35",
+    "lucide-svelte": "^0.577.0",
+    "node-gyp": "^12.2.0",
+    "three": "^0.163.0",
+    "three-gpu-pathtracer": "^0.0.24"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "^5.0.1",
+    "@sveltejs/kit": "^2.5.5",
+    "@sveltejs/vite-plugin-svelte": "^3.1.0",
+    "@types/better-sqlite3": "^7.6.9",
+    "@types/three": "^0.163.0",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "svelte": "^4.2.15",
+    "svelte-check": "^3.6.9",
+    "tailwindcss": "^3.4.3",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.10"
+  }
+}
